@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAHAM-FOODS</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf2;
+  color: #292929;
+}
+
+header {
+  background: #174d32;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 16px;
+}
+
+nav {
+  background: #103b27;
+  padding: 14px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 20px;
+  background: #f4e9d2;
+}
+
+.hero h2 {
+  color: #174d32;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+.products {
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.products h2 {
+  color: #174d32;
+  margin-bottom: 25px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.product {
+  background: white;
+  border-radius: 12px;
+  padding: 22px 10px;
+  box-shadow: 0 2px 9px #00000015;
+}
+
+.product span {
+  font-size: 40px;
+}
+
+.product h3 {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.contact {
+  background: #174d32;
+  color: white;
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.contact p {
+  margin: 15px 0;
+  line-height: 1.7;
+}
+
+.contact a {
+  display: inline-block;
+  background: #f1c75b;
+  color: #173c27;
+  padding: 14px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+footer {
+  background: #103b27;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZAHAM-FOODS</h1>
+  <p>Quality Food Products at Affordable Prices</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to ZAHAM-FOODS</h2>
+  <p>
+    Your trusted place for food ingredients and local food products.
+    We sell quality food items, spices, grains and more.
+    We are located between town and city, Gusau, Zamfara State.
+  </p>
+</section>
+
+<section class="products" id="products">
+  <h2>Our Products</h2>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <span>🌶️</span>
+      <h3>Curry Spice</h3>
+    </div>
+
+    <div class="product">
+      <span>🌾</span>
+      <h3>Garin Kunu</h3>
+    </div>
+
+    <div class="product">
+      <span>🥣</span>
+      <h3>Egusi</h3>
+    </div>
+
+    <div class="product">
+      <span>🌾</span>
+      <h3>Garin Masa</h3>
+    </div>
+
+    <div class="product">
+      <span>🌾</span>
+      <h3>Garin Tuwo</h3>
+    </div>
+
+    <div class="product">
+      <span>🌾</span>
+      <h3>Garin Danwake</h3>
+    </div>
+
+    <div class="product">
+      <span>🍲</span>
+      <h3>Garin Wake</h3>
+    </div>
+
+    <div class="product">
+      <span>🥩</span>
+      <h3>Washed Ponmo</h3>
+    </div>
+
+    <div class="product">
+      <span>🧂</span>
+      <h3>Mixed Spice</h3>
+    </div>
+
+    <div class="product">
+      <span>🍛</span>
+      <h3>Jollof Spice</h3>
+    </div>
+
+    <div class="product">
+      <span>🥤</span>
+      <h3>Zobo Blend</h3>
+    </div>
+
+    <div class="product">
+      <span>🌿</span>
+      <h3>Saikuma Garin Wake</h3>
+    </div>
+
+    <div class="product">
+      <span>🥩</span>
+      <h3>Ganda / Langabu</h3>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+
+  <p>
+    For more information, product enquiries
+    and orders, please contact us.
+  </p>
+
+  <p><strong>Location:</strong> Gusau, Zamfara State, Nigeria</p>
+
+  <p><strong>Phone:</strong> +234 706 714 8105</p>
+
+  <a href="https://wa.me/2347067148105">
+    CONTACT US ON WHATSAPP
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 ZAHAM-FOODS. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
